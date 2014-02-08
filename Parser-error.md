@@ -1,5 +1,3 @@
-# Parser error
-
 This page is about how ShellCheck reports parser errors, to aid you in finding problems. If you're getting a parser error for code you know or think is correct, you should [submit a bug](https://github.com/koalaman/shellcheck/issues/new) with an example!
 
 When ShellCheck is unable to parse a file, it'll output several errors to help pinpoint the problem:
