@@ -12,6 +12,6 @@
 
 (An explanation of why the code is problematic and how the correct code is an improvement)
 
-### Contradictions
+### Contraindications
 
 (Cases where the user may choose to ignore this warning, if any.)
