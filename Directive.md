@@ -17,4 +17,4 @@ and `source` to tell ShellCheck where to find a sourced file:
 
 Directives are scoped to the structure that follows it. For example, before a function it silences all warnings (or overrides all `source` statements) in the function Before a case statement, it silences all warnings in all branches of the case statement.
 
-Silencing parser errors is purely cosmetic, and will not make ShellCheck continue. 
+Silencing parser errors is purely cosmetic, and will not make ShellCheck continue.

@@ -1,6 +1,6 @@
 ## Getting JUnit XML from ShellCheck
 
-ShellCheck does not have a JUnit XML formatter, but here you can find `checkstyle2junit.xslt`, a XSLT program that converts from Checkstyle XML output to JUnit XML. 
+ShellCheck does not have a JUnit XML formatter, but here you can find `checkstyle2junit.xslt`, a XSLT program that converts from Checkstyle XML output to JUnit XML.
 
 Here's shellcheck's checkstyle XML output:
 
