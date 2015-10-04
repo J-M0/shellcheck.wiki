@@ -10,7 +10,7 @@ sudo ln -s libgmp.so.3 /usr/lib64/libgmp.so.10
 
 # Get haskell. https://www.haskell.org/platform/linux.html#linux-generic
 # Or follow https://wiki.haskell.org/GNU/Linux#RHEL.2C_CentOS.2C_Scientific_Linux_5_and_6_and_Fedora_16_and_17.
-pushd "$(mktemp -d)" # prevent tarball from messing whereever you are up
+pushd "$(mktemp -d)" # prevent tarball from messing wherever you are up
 wget https://haskell.org/platform/download/7.10.2/haskell-platform-7.10.2-a-unknown-linux-deb7.tar.gz
 tar xvzf haskell-platform-7.10.2-a-unknown-linux-deb7.tar.gz
 ./install-haskell-platform.sh
