@@ -1,4 +1,4 @@
-Shellcheck directives allows selectively silencing warnings, and takes the form of comments in files:
+Shellcheck directives allows selectively [[ignore]] warnings, and takes the form of comments in files:
 
     hexToAscii() {
       # shellcheck disable=SC2059
