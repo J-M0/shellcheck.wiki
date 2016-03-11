@@ -4,12 +4,12 @@
     sudo ln -s /usr/lib64/libgmp.so.3  /usr/lib64/libgmp.so.10
 
 # Get Haskell and build it
-    pushd "$(mktemp -d)"
 #### From https://www.haskell.org/platform/linux.html#linux-generic 
+    pushd "$(mktemp -d)"
     wget https://haskell.org/platform/download/7.10.2/haskell-platform-7.10.2-a-unknown-linux-deb7.tar.gz
     tar xvzf haskell-platform-7.10.2-a-unknown-linux-deb7.tar.gz
     ./install-haskell-platform.sh
-popd
+    popd
 # Install shellcheck
     cabal install shellcheck
 
