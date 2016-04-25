@@ -16,7 +16,7 @@ addons:
     - shellcheck
 
 script:
- - shellcheck *.sh
+ - bash -c 'shopt -s globstar; shellcheck **/*.{sh,bash}'
 
 matrix:
   fast_finish: true
