@@ -1,0 +1,136 @@
+# Integrating with ShellCheck
+
+Are you working on an editor linting plugin, a continuous testing tool, a precommit hook or similar, and want to use ShellCheck as a part of it? 
+
+The easiest way is to just invoke `shellcheck`, either on a file or on stdin, and process the json, xml or gcc-style format it can output.
+
+
+Here is an integration checklist. Each point is described further below:
+
+1. Pick a machine parsable output format: json, xml or gcc
+1. Decide whether you want to manually specify a shell dialect
+1. Decide whether you want to follow `source`d files that are not specified as input
+1. Check `shellcheck`s exit code
+1. Allow configuring or passing through the environment variable `SHELLCHECK_OPTS`
+1. Consider linking to the wiki for more information about individual errors
+
+## Pick the output format that makes your life easier
+
+ShellCheck currently has three machine parsable output formats
+
+### JSON output
+
+ShellCheck can output a simple JSON format consisting of a single array of objects (formatted for clarity):
+
+```
+$ shellcheck -f json myscript myotherscript
+[
+  {
+    "file": "myotherscript",
+    "line": 2,
+    "column": 2,
+    "level": "error",
+    "code": 1035,
+    "message": "You need a space after the [ and before the ]."
+  },
+  {
+    "file": "myscript",
+    "line": 2,
+    "column": 6,
+    "level": "warning",
+    "code": 2039,
+    "message": "In POSIX sh, echo flags are undefined."
+  },
+  {
+    "file": "myscript",
+    "line": 2,
+    "column": 9,
+    "level": "info",
+    "code": 2086,
+    "message": "Double quote to prevent globbing and word splitting."
+  }
+]
+```
+
+`line` and `column` start at 1, and assume a tab size of 8.
+
+
+### XML output
+
+ShellCheck can output a CheckStyle compatible XML format:
+
+```
+$ shellcheck -f checkstyle myscript myotherscript
+<?xml version='1.0' encoding='UTF-8'?>
+<checkstyle version='4.3'>
+<file name='myscript' >
+<error line='2' column='6' severity='warning' message='In POSIX sh&#44; echo flags are undefined.' source='ShellCheck.SC2039' />
+<error line='2' column='9' severity='info' message='Double quote to prevent globbing and word splitting.' source='ShellCheck.SC2086' />
+</file>
+<file name='myotherscript' >
+<error line='2' column='2' severity='error' message='You need a space after the &#91; and before the &#93;.' source='ShellCheck.SC1035' />
+</file>
+</checkstyle>
+```
+
+`line` and `column` start at 1, and assume a tab size of 8.
+
+
+### GCC compatible error messages
+
+If your tool already contains a parser for GCC style error messages, you can have ShellCheck output that:
+
+```
+$ shellcheck -f gcc myscript myotherscript
+myscript:2:6: warning: In POSIX sh, echo flags are undefined. [SC2039]
+myscript:2:9: note: Double quote to prevent globbing and word splitting. [SC2086]
+myotherscript:2:2: error: You need a space after the [ and before the ]. [SC1035]
+```
+
+`line` and `column` start at 1, and assume a tab size of 1 (like `gcc` itself).
+
+
+## Decide whether you want to specify a shell dialect
+
+If unspecified, ShellCheck will read the shebang, e.g. `#!/bin/sh`, to determine whether to treat the script as a `sh` script, or a `dash` / `bash` / `ksh` script. If no shebang is specified, an /undefined/ default will be used. 
+
+Leaving this to ShellCheck is usually the simplest, easiest and best option.
+
+However, if your tool deals with a lot of files that for any reason have no shebangs, or if it lets the user explicitly set which shell the scripts are intended for, you can specify the dialect with `-s`, e.g. `-s dash` or `-s bash`.
+
+## Decide whether you want to follow `source`d files that are not specified as input
+
+Shell scripts can source/`.`/include arbitrary files. ShellCheck will by default not follow such include statements (unless specified on the command line), in case a hostile script tries to `source /dev/zero` to DoS the system, or `source ~/.ssh/id_rsa` to try to crash with an interesting message.
+
+```
+$ shellcheck foo
+In foo line 2:
+source bar
+^-- SC1091: Not following: bar was not specified as input (see shellcheck -x).
+```
+
+This is useful for remote services like shellcheck.net which accepts arbitrary input from untrusted users, but mostly pointless for e.g. a local editor plugin.
+
+Add `-x` to shellcheck if you would like it to trust the script and follow all includes. To only follow certain includes, add them as file arguments.
+
+
+
+## Check `shellcheck`s exit code
+
+ShellCheck returns useful exit codes:
+
++ 0: All files successfully scanned with no issues.
++ 1: All files successfully scanned with some issues.
++ 2: Some files could not be processed (e.g. file not found, is a directory).
++ Other: Bad syntax or options, no point in trying again
+
+## Allow passing through or configuring the environment variable `SHELLCHECK_OPTS`
+
+ShellCheck will look at the environment variable SHELLCHECK_OPTS (space separated arguments to prepend to the command line). Please allow this variable to be passed through from the environment or configured by the user, as it will allow setting additional options both now and in the future.
+
+## Consider linking to the wiki for more information about individual warnings
+
+ShellCheck's warnings usually fit on a single line and can therefore be terse. 
+
+To provide users with more information, you can construct a wiki link given the error code: `https://github.com/koalaman/shellcheck/wiki/SC2086` for [SC2086](https://github.com/koalaman/shellcheck/wiki/SC2086) about unquoted variables. 
+
