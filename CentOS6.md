@@ -1,3 +1,5 @@
+_Note: Haskell Platform v8.0.1 requires glibc v2.14 but CentOS 6 has v2.12 so be sure to download a v7 release from their [prior releases](https://www.haskell.org/platform/prior.html) page._
+
 # Deps
     yum groupinstall "Development Tools" -y
     yum install gmp-devel # may need epel
