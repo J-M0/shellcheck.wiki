@@ -17,6 +17,7 @@ tar xvzf haskell-platform-7.10.2-a-unknown-linux-deb7.tar.gz
 popd
 
 # do the normal cabal thing
+cabal upate
 cabal install shellcheck
 cp ~/.cabal/bin/shellcheck /usr/local/bin
 ```
