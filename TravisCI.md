@@ -45,5 +45,5 @@ script:
  - docker run -v $(pwd):/scripts koalaman/shellcheck /scripts/yourscript.sh
 
 matrix:
-fast_finish: true
+  fast_finish: true
 ```
