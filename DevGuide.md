@@ -1,6 +1,6 @@
 # ShellCheck Dev Guide
 
-Want to write a new test? 
+Want to write a new test?  (as opposed to an [[Integration]] with an editor or CI system)
 
 Some familiarity with Haskell helps. Most checks just use pattern matching and function calls. Grokking monads is generally not required, but `do` notation may come in handy. 
 
