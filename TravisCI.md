@@ -81,5 +81,5 @@ cache:
   - $HOME/.cabal
 ```
 
-> Here's another Git submodule to check all Bash scripts in the repository excluding it's submodules:  
+> Here's another Git submodule to check all Bash scripts in the repository excluding its submodules using ShellCheck:  
 > https://github.com/Lin-Buo-Ren/GNU-Bash-Automatic-Checking-Program-for-Git-Projects
