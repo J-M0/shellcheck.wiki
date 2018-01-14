@@ -30,3 +30,5 @@ Shellcheck says:
 1. Potentially some specific suggestions, such as when missing a `fi`.
 
 Here, shellcheck says that the command on line 1 is faulty, which makes it easier to find and fix the actual problem.
+
+Most of ShellCheck's functionality (specifically, any checks with code >= SC2000) only applies to scripts that parse successfully, so make sure to rerun ShellCheck after fixing any syntax errors.
