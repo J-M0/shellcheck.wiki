@@ -19,6 +19,6 @@
 
 (Cases where the user may choose to ignore this warning, if any.)
 
-### Other resources:
+### Related resources:
 
 (BashFAQ entry, StackOverflow duplicate, man pages, POSIX docs, etc)
