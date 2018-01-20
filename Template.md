@@ -21,4 +21,4 @@
 
 ### Related resources:
 
-(BashFAQ entry, StackOverflow duplicate, man pages, POSIX docs, etc)
+* Help by adding links to BashFAQ, StackOverflow, man pages, POSIX, etc!
