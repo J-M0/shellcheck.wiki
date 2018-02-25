@@ -1,5 +1,11 @@
 ### Welcome to the ShellCheck wiki! 
 
+If you tried to follow a link for an issue but ended up here, it means that page does not exist yet :(
+
+You can [file an issue](https://github.com/koalaman/shellcheck/issues) about it and ask that it be added.
+
+---
+
 [ShellCheck](https://github.com/koalaman/shellcheck) is a static analysis tool for shell scripts. This wiki holds all the long form descriptions of warnings and suggestions it outputs. If you get this output:
 
 ```
