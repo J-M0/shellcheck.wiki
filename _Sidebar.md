@@ -300,3 +300,6 @@
   * [SC2225](https://github.com/koalaman/shellcheck/wiki/SC2225)
   * [SC2226](https://github.com/koalaman/shellcheck/wiki/SC2226)
   * [SC2227](https://github.com/koalaman/shellcheck/wiki/SC2227)
+  * [SC2228](https://github.com/koalaman/shellcheck/wiki/SC2228)
+  * [SC2229](https://github.com/koalaman/shellcheck/wiki/SC2229)
+  * [SC2230](https://github.com/koalaman/shellcheck/wiki/SC2230)
