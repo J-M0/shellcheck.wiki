@@ -21,3 +21,7 @@ On [ShellCheck.net](http://www.shellcheck.net), you can just click the error cod
 
 
 If you would like to contribute and create a page, just copy the [[Template]] and give it a name like [[SC1000]], and bask in unending appreciation from shell scripters world wide!
+
+---
+
+Looking for tips and tricks, or have one to share? Check out [[Contrib]]!
