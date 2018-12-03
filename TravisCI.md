@@ -22,9 +22,6 @@ contributor hugovk says:
 ```yaml
 language: bash
 
-# Use container-based infrastructure for quicker build start-up
-sudo: false
-
 addons:
   apt:
     sources:
