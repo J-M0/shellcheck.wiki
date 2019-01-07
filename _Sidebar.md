@@ -9,6 +9,7 @@
   * [Ignore](https://github.com/koalaman/shellcheck/wiki/Ignore)
 
 * Integrating and extending
+  * [CircleCI](https://github.com/koalaman/shellcheck/wiki/CircleCI)
   * [DevGuide](https://github.com/koalaman/shellcheck/wiki/DevGuide)
   * [Integration](https://github.com/koalaman/shellcheck/wiki/Integration)
   * [JUnit](https://github.com/koalaman/shellcheck/wiki/JUnit)
