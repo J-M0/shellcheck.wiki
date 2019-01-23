@@ -13,7 +13,9 @@
   * [DevGuide](https://github.com/koalaman/shellcheck/wiki/DevGuide)
   * [Integration](https://github.com/koalaman/shellcheck/wiki/Integration)
   * [JUnit](https://github.com/koalaman/shellcheck/wiki/JUnit)
+  * [Phabricator](https://github.com/koalaman/shellcheck/wiki/Phabricator)
   * [TravisCI](https://github.com/koalaman/shellcheck/wiki/TravisCI)
+
 
 * [Parser error](https://github.com/koalaman/shellcheck/wiki/Parser-error)
 * [Severity](https://github.com/koalaman/shellcheck/wiki/severity)
