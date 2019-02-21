@@ -6,6 +6,7 @@ Here are the current (known) Severity rating for "errors":
 * "Error"
 * "Warning"
 * "Info"
+* "Style"
 
 ## Determination of Severity Rating
 TBD
