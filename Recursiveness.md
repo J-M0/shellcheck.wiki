@@ -19,7 +19,8 @@ To check files with one of multiple extensions:
 # globstar makes ** recursive.
 # nullglob will prevent one of the extension pattens from appearing in the arg list
 # if they don't match.
-shopt -s globstar nullglob
+# dot glob will match shell scripts in hidden directories.
+shopt -s globstar nullglob dotglob
 shellcheck /path/to/scripts/**/*.{sh,bash,ksh}
 
 # POSIX
