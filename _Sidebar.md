@@ -9,6 +9,7 @@
   * [Ignore](https://github.com/koalaman/shellcheck/wiki/Ignore)
 
 * Integrating and extending
+  * [Azure Pipelines](https://github.com/koalaman/shellcheck/wiki/Azure-Pipelines)
   * [CircleCI](https://github.com/koalaman/shellcheck/wiki/CircleCI)
   * [DevGuide](https://github.com/koalaman/shellcheck/wiki/DevGuide)
   * [Integration](https://github.com/koalaman/shellcheck/wiki/Integration)
