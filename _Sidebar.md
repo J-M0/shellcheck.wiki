@@ -16,6 +16,7 @@
   * [JUnit](https://github.com/koalaman/shellcheck/wiki/JUnit)
   * [Phabricator](https://github.com/koalaman/shellcheck/wiki/Phabricator)
   * [TravisCI](https://github.com/koalaman/shellcheck/wiki/TravisCI)
+  * [GitLab CI](https://github.com/koalaman/shellcheck/wiki/GitLab-CI)
 
 
 * [Parser error](https://github.com/koalaman/shellcheck/wiki/Parser-error)
