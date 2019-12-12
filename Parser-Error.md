@@ -1,3 +1,4 @@
+```bash
 #!/bin/bash
 #echo hi
 #!/bin/bash
@@ -42,3 +43,4 @@ do
     backup_file $ file
 done
 echo "backup process end"
+```
