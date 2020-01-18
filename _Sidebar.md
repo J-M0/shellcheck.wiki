@@ -19,7 +19,6 @@
   * [GitLab CI](https://github.com/koalaman/shellcheck/wiki/GitLab-CI)
 
 
-* [Parser error](https://github.com/koalaman/shellcheck/wiki/Parser-error)
 * [Severity](https://github.com/koalaman/shellcheck/wiki/severity)
 * [Template](https://github.com/koalaman/shellcheck/wiki/Template)
 
