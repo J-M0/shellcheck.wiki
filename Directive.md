@@ -7,7 +7,7 @@ hexToAscii() {
 }
 ```
 
-Supported directives are 
+## Supported directives
 
 ### disable
 Prevent shellcheck from processing one or more warnings:
