@@ -9,6 +9,7 @@
   * [Ignore](https://github.com/koalaman/shellcheck/wiki/Ignore)
 
 * Integrating and extending
+  * [Misc. contributions](https://github.com/koalaman/shellcheck/wiki/Contrib)
   * [Azure Pipelines](https://github.com/koalaman/shellcheck/wiki/Azure-Pipelines)
   * [CircleCI](https://github.com/koalaman/shellcheck/wiki/CircleCI)
   * [DevGuide](https://github.com/koalaman/shellcheck/wiki/DevGuide)
@@ -17,7 +18,6 @@
   * [Phabricator](https://github.com/koalaman/shellcheck/wiki/Phabricator)
   * [TravisCI](https://github.com/koalaman/shellcheck/wiki/TravisCI)
   * [GitLab CI](https://github.com/koalaman/shellcheck/wiki/GitLab-CI)
-
 
 * [Severity](https://github.com/koalaman/shellcheck/wiki/severity)
 * [Template](https://github.com/koalaman/shellcheck/wiki/Template)
