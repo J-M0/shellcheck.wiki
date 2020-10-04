@@ -9,7 +9,7 @@ https://circleci.com/orbs/registry/orb/circleci/shellcheck
 version: 2.1
 
 orbs:
-  shellcheck: circleci/shellcheck@1.0.0
+  shellcheck: circleci/shellcheck@2.0.0
 
 workflows:
   shellcheck:
