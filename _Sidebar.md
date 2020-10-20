@@ -18,6 +18,7 @@
   * [Phabricator](https://github.com/koalaman/shellcheck/wiki/Phabricator)
   * [TravisCI](https://github.com/koalaman/shellcheck/wiki/TravisCI)
   * [GitLab CI](https://github.com/koalaman/shellcheck/wiki/GitLab-CI)
+  * [Drone](https://github.com/koalaman/shellcheck/wiki/Drone)
 
 * [Severity](https://github.com/koalaman/shellcheck/wiki/severity)
 * [Template](https://github.com/koalaman/shellcheck/wiki/Template)
