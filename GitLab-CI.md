@@ -18,5 +18,5 @@ test:
     - apk update
     - apk add git
     script:
-    - git ls-files --exclude='*.sh' --ignored | xargs shellcheck
+    - git ls-files --exclude='*.sh' --ignored -z | xargs -0 shellcheck
 ```
