@@ -1,4 +1,4 @@
-For a basic configuration, place the following in your ` .drone.yml`:
+For a basic configuration, place the following in your `.drone.yml`:
 
 ```yaml
 ---
@@ -13,7 +13,7 @@ steps:
       - "shellcheck testScript.sh"
 ```
 
-To check all .sh files in the repo:
+To check all `.sh` files in the repo:
 
 ```yaml
 steps:
