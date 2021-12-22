@@ -1,4 +1,4 @@
-Simple test job for GitLab (analyse testScript.sh):
+Simple test job for GitLab (analyse `testScript.sh`):
 
 ```yaml
 test:
@@ -8,7 +8,7 @@ test:
     - shellcheck testScript.sh
 ```
 
-Here is a CI job that will lint all shell scripts in a git repository:
+Here is a CI job that will lint all shell-scripts in a Git repository:
 
 ```yaml
 test:
