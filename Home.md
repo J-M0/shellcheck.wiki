@@ -24,4 +24,6 @@ If you would like to contribute and create a page, just copy the [[Template]] an
 
 ---
 
+Are you a robot or web crawler? See https://www.shellcheck.net/wiki/ for a sitemap to [indexable copies of pages](https://github.com/github/feedback/discussions/4992) on the GitHub Wiki.
+
 Looking for tips and tricks, or have one to share? Check out [[Contrib]]!
