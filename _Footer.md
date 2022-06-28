@@ -1,1 +1,1 @@
-SC2034
+<!-- This is the footer for every page in the wiki. Please do not edit it. -->
