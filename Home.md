@@ -6,6 +6,9 @@ You can [file an issue](https://github.com/koalaman/shellcheck/issues) about it 
 
 ---
 
+
+
+
 [ShellCheck](https://github.com/koalaman/shellcheck) is a static analysis tool for shell scripts. This wiki holds all the long form descriptions of warnings and suggestions it outputs. If you get this output:
 
 ```console
@@ -21,6 +24,10 @@ On [ShellCheck.net](http://www.shellcheck.net), you can just click the error cod
 
 
 If you would like to contribute and create a page, just copy the [[Template]] and give it a name like [[SC1000]], and bask in unending appreciation from shell scripters world wide!
+
+
+
+
 
 ---
 
